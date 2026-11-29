@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:42:08.692Z",
+  "updatedAt": "2026-11-29T09:42:27.890Z",
   "categories": [
     {
       "id": "ai",
@@ -147,6 +147,29 @@
       "starts": "2026-11-20",
       "ends": "2026-11-30",
       "addedAt": "2026-11-09T13:21:46.000Z"
+    },
+    {
+      "id": "ant-advanced-network-toolkit",
+      "name": "ANT - Advanced Network Toolkit",
+      "url": "https://www.anttoolkit.com/#pricing",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "discount": "Launch price $34.30",
+      "description": "Native Mac app for network engineers and admins: VLAN switching, network scan, ping and traceroute in one place.",
+      "code": "BLACKFRIDAY26",
+      "prices": [
+        {
+          "plan": "One-time, 2 Macs",
+          "before": 49,
+          "after": 34.3
+        }
+      ],
+      "terms": "One-time purchase, no subscription. Enter code BLACKFRIDAY26 at checkout. 3-day free trial.",
+      "ends": "2026-12-01",
+      "icon": "https://www.anttoolkit.com/apple-touch-icon.png",
+      "addedAt": "2026-11-29T09:42:19.000Z"
     },
     {
       "id": "appgrid",
