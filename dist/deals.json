@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:12:14.828Z",
+  "updatedAt": "2026-11-29T14:11:22.619Z",
   "categories": [
     {
       "id": "ai",
@@ -6059,6 +6059,32 @@
       "makerUrl": "https://getskywall.app",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1c/0b/c21c0b53-3546-d814-bff1-9ebc4fb2bbff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "addedAt": "2026-11-24T05:18:20.000Z"
+    },
+    {
+      "id": "slap-alert",
+      "name": "Slap Alert",
+      "url": "https://slapalert.com/?ref=mac-black-friday",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "description": "A pixel monkey in the Mac menu bar slaps a sticky note on screen for every sale.",
+      "discount": "50% off",
+      "code": "BLACKFRIDAY50",
+      "prices": [
+        {
+          "plan": "Unlock",
+          "before": 19,
+          "after": 9.5
+        }
+      ],
+      "terms": "Code BLACKFRIDAY50 at slapalert.com checkout through Nov 30, 11:59 PM ET. Plus tax where applicable.",
+      "starts": "2026-11-27",
+      "ends": "2026-11-30",
+      "maker": "Newt",
+      "makerUrl": "https://slapalert.com/",
+      "icon": "https://slapalert.com/assets/icon.png",
+      "addedAt": "2026-11-29T14:11:14.000Z"
     },
     {
       "id": "sleep-songs",
