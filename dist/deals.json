@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:50:45.172Z",
+  "updatedAt": "2026-11-29T11:12:14.828Z",
   "categories": [
     {
       "id": "ai",
@@ -1091,6 +1091,32 @@
       "starts": "2026-11-09",
       "terms": "with code BLACKFRIDAY at appsbymo.app (regular $14.99). Nov 9 - Dec 1, 2026",
       "addedAt": "2026-11-09T13:16:05.000Z"
+    },
+    {
+      "id": "cinenotch",
+      "name": "CineNotch",
+      "url": "https://cinenotch.cam/?ref=mac-black-friday",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Docks Picture in Picture into your MacBook’s notch so the video isn’t over your work.",
+      "discount": "Launch price $10.49",
+      "code": "BLACKFRIDAY30",
+      "prices": [
+        {
+          "plan": "One-time license",
+          "before": 14.99,
+          "after": 10.49
+        }
+      ],
+      "terms": "72-hour free trial, then $14.99. Code BLACKFRIDAY30. Ends Nov 30, 23:59 Bucharest.",
+      "starts": "2026-11-29",
+      "ends": "2026-11-30",
+      "maker": "Nikita Verba",
+      "makerUrl": "https://cinenotch.cam",
+      "icon": "https://cinenotch.cam/assets/icon-256.png",
+      "addedAt": "2026-11-29T11:11:56.000Z"
     },
     {
       "id": "cleanclip",
