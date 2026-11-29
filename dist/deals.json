@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:50:03.266Z",
+  "updatedAt": "2026-11-29T10:50:21.690Z",
   "categories": [
     {
       "id": "ai",
@@ -5324,6 +5324,27 @@
       "starts": "2026-11-24",
       "terms": "Automatically applied to the one-time in-app purchase. No code needed. November 24–30, 2026.",
       "addedAt": "2026-11-09T13:23:44.000Z"
+    },
+    {
+      "id": "sadfinder",
+      "name": "SADFinder",
+      "url": "https://sadfinder.com/",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "discount": "Lifetime $29",
+      "description": "A Mac file manager with folder tabs and a path bar you can type into.",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 49,
+          "after": 29
+        }
+      ],
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "addedAt": "2026-11-29T10:50:09.000Z"
     },
     {
       "id": "screen-folders",
