@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:11:44.181Z",
+  "updatedAt": "2026-11-30T14:36:16.572Z",
   "categories": [
     {
       "id": "ai",
@@ -1148,6 +1148,29 @@
       "makerUrl": "https://cinenotch.cam",
       "icon": "https://cinenotch.cam/assets/icon-256.png",
       "addedAt": "2026-11-29T11:11:56.000Z"
+    },
+    {
+      "id": "clean-house",
+      "name": "Clean House",
+      "url": "https://cleanhousemac.com/?utm_source=mac-black-friday#pricing",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Mac storage cleaner that explains every file before it goes: what made it, if it comes back, if it's safe. Trash-only, with undo.",
+      "discount": "Launch price $6.99",
+      "prices": [
+        {
+          "plan": "Pro (one-time)",
+          "before": 9.99,
+          "after": 6.99
+        }
+      ],
+      "terms": "One-time purchase, no subscription. Free to scan; first 5 GB of cleaning free. macOS 15+.",
+      "ends": "2026-12-01",
+      "maker": "Shiva Chandra",
+      "makerUrl": "https://cleanhousemac.com",
+      "addedAt": "2026-11-30T14:36:07.000Z"
     },
     {
       "id": "cleanclip",
